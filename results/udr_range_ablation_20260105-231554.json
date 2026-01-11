@@ -1,0 +1,418 @@
+{
+    "task": "Task3 UDR range ablation",
+    "timestamp": "20260105-231554",
+    "cfg05": {
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "n_steps": 2048,
+        "net_arch": [
+            64,
+            64
+        ]
+    },
+    "base_env": "CustomHopper-source-v0",
+    "train_steps_per_run": 200000,
+    "eval_episodes": 50,
+    "ranges": [
+        {
+            "range_name": "R1_narrow",
+            "scale_low": 0.9,
+            "scale_high": 1.1,
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "source_mean_over_seeds": 800.5088321600001,
+            "source_std_over_seeds": 106.54406450827439,
+            "target_mean_over_seeds": 828.7753761733334,
+            "target_std_over_seeds": 131.86976301468334
+        },
+        {
+            "range_name": "R2_mid",
+            "scale_low": 0.8,
+            "scale_high": 1.2,
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "source_mean_over_seeds": 1052.2066653333334,
+            "source_std_over_seeds": 322.4821769417677,
+            "target_mean_over_seeds": 1386.0297551266667,
+            "target_std_over_seeds": 28.538760935260324
+        },
+        {
+            "range_name": "R3_wide",
+            "scale_low": 0.6,
+            "scale_high": 1.4,
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "source_mean_over_seeds": 1055.4927212933335,
+            "source_std_over_seeds": 288.03798955323293,
+            "target_mean_over_seeds": 940.5247138600001,
+            "target_std_over_seeds": 245.0801044929107
+        }
+    ],
+    "runs": [
+        {
+            "range_name": "R1_narrow",
+            "seed": 0,
+            "train_env": "CustomHopper-source-v0",
+            "udr": {
+                "type": "mass",
+                "bodies": [
+                    "thigh",
+                    "leg",
+                    "foot"
+                ],
+                "scale_low": 0.9,
+                "scale_high": 1.1
+            },
+            "cfg05": {
+                "learning_rate": 0.0003,
+                "gamma": 0.99,
+                "n_steps": 2048,
+                "net_arch": [
+                    64,
+                    64
+                ]
+            },
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "model_path": "./models/udr_R1_narrow_seed0_final_20260105-230227.zip",
+            "interrupted": false,
+            "train_time_sec": 90.92102408409119,
+            "eval_source": {
+                "mean": 737.95287576,
+                "std": 20.085559374320074
+            },
+            "eval_target": {
+                "mean": 747.09004338,
+                "std": 13.031587195676344
+            }
+        },
+        {
+            "range_name": "R1_narrow",
+            "seed": 1,
+            "train_env": "CustomHopper-source-v0",
+            "udr": {
+                "type": "mass",
+                "bodies": [
+                    "thigh",
+                    "leg",
+                    "foot"
+                ],
+                "scale_low": 0.9,
+                "scale_high": 1.1
+            },
+            "cfg05": {
+                "learning_rate": 0.0003,
+                "gamma": 0.99,
+                "n_steps": 2048,
+                "net_arch": [
+                    64,
+                    64
+                ]
+            },
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "model_path": "./models/udr_R1_narrow_seed1_final_20260105-230403.zip",
+            "interrupted": false,
+            "train_time_sec": 88.99343395233154,
+            "eval_source": {
+                "mean": 713.0748869399999,
+                "std": 61.80937938817754
+            },
+            "eval_target": {
+                "mean": 724.42823094,
+                "std": 69.00467948516685
+            }
+        },
+        {
+            "range_name": "R1_narrow",
+            "seed": 2,
+            "train_env": "CustomHopper-source-v0",
+            "udr": {
+                "type": "mass",
+                "bodies": [
+                    "thigh",
+                    "leg",
+                    "foot"
+                ],
+                "scale_low": 0.9,
+                "scale_high": 1.1
+            },
+            "cfg05": {
+                "learning_rate": 0.0003,
+                "gamma": 0.99,
+                "n_steps": 2048,
+                "net_arch": [
+                    64,
+                    64
+                ]
+            },
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "model_path": "./models/udr_R1_narrow_seed2_final_20260105-230536.zip",
+            "interrupted": false,
+            "train_time_sec": 83.45015072822571,
+            "eval_source": {
+                "mean": 950.4987337800002,
+                "std": 206.77138827125327
+            },
+            "eval_target": {
+                "mean": 1014.8078542000002,
+                "std": 140.62091233878283
+            }
+        },
+        {
+            "range_name": "R2_mid",
+            "seed": 0,
+            "train_env": "CustomHopper-source-v0",
+            "udr": {
+                "type": "mass",
+                "bodies": [
+                    "thigh",
+                    "leg",
+                    "foot"
+                ],
+                "scale_low": 0.8,
+                "scale_high": 1.2
+            },
+            "cfg05": {
+                "learning_rate": 0.0003,
+                "gamma": 0.99,
+                "n_steps": 2048,
+                "net_arch": [
+                    64,
+                    64
+                ]
+            },
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "model_path": "./models/udr_R2_mid_seed0_final_20260105-230705.zip",
+            "interrupted": false,
+            "train_time_sec": 79.15474319458008,
+            "eval_source": {
+                "mean": 1262.09433266,
+                "std": 65.13062800646858
+            },
+            "eval_target": {
+                "mean": 1346.1013573200003,
+                "std": 10.90320382225596
+            }
+        },
+        {
+            "range_name": "R2_mid",
+            "seed": 1,
+            "train_env": "CustomHopper-source-v0",
+            "udr": {
+                "type": "mass",
+                "bodies": [
+                    "thigh",
+                    "leg",
+                    "foot"
+                ],
+                "scale_low": 0.8,
+                "scale_high": 1.2
+            },
+            "cfg05": {
+                "learning_rate": 0.0003,
+                "gamma": 0.99,
+                "n_steps": 2048,
+                "net_arch": [
+                    64,
+                    64
+                ]
+            },
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "model_path": "./models/udr_R2_mid_seed1_final_20260105-230833.zip",
+            "interrupted": false,
+            "train_time_sec": 82.10427379608154,
+            "eval_source": {
+                "mean": 596.61698898,
+                "std": 142.9364762017039
+            },
+            "eval_target": {
+                "mean": 1411.09136514,
+                "std": 402.69765179338174
+            }
+        },
+        {
+            "range_name": "R2_mid",
+            "seed": 2,
+            "train_env": "CustomHopper-source-v0",
+            "udr": {
+                "type": "mass",
+                "bodies": [
+                    "thigh",
+                    "leg",
+                    "foot"
+                ],
+                "scale_low": 0.8,
+                "scale_high": 1.2
+            },
+            "cfg05": {
+                "learning_rate": 0.0003,
+                "gamma": 0.99,
+                "n_steps": 2048,
+                "net_arch": [
+                    64,
+                    64
+                ]
+            },
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "model_path": "./models/udr_R2_mid_seed2_final_20260105-231001.zip",
+            "interrupted": false,
+            "train_time_sec": 80.68480682373047,
+            "eval_source": {
+                "mean": 1297.90867436,
+                "std": 17.33990192340766
+            },
+            "eval_target": {
+                "mean": 1400.89654292,
+                "std": 60.4203302916666
+            }
+        },
+        {
+            "range_name": "R3_wide",
+            "seed": 0,
+            "train_env": "CustomHopper-source-v0",
+            "udr": {
+                "type": "mass",
+                "bodies": [
+                    "thigh",
+                    "leg",
+                    "foot"
+                ],
+                "scale_low": 0.6,
+                "scale_high": 1.4
+            },
+            "cfg05": {
+                "learning_rate": 0.0003,
+                "gamma": 0.99,
+                "n_steps": 2048,
+                "net_arch": [
+                    64,
+                    64
+                ]
+            },
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "model_path": "./models/udr_R3_wide_seed0_final_20260105-231131.zip",
+            "interrupted": false,
+            "train_time_sec": 79.25263929367065,
+            "eval_source": {
+                "mean": 1419.4352510200001,
+                "std": 85.76651207589063
+            },
+            "eval_target": {
+                "mean": 1282.44790472,
+                "std": 200.58626152120732
+            }
+        },
+        {
+            "range_name": "R3_wide",
+            "seed": 1,
+            "train_env": "CustomHopper-source-v0",
+            "udr": {
+                "type": "mass",
+                "bodies": [
+                    "thigh",
+                    "leg",
+                    "foot"
+                ],
+                "scale_low": 0.6,
+                "scale_high": 1.4
+            },
+            "cfg05": {
+                "learning_rate": 0.0003,
+                "gamma": 0.99,
+                "n_steps": 2048,
+                "net_arch": [
+                    64,
+                    64
+                ]
+            },
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "model_path": "./models/udr_R3_wide_seed1_final_20260105-231258.zip",
+            "interrupted": false,
+            "train_time_sec": 88.68922996520996,
+            "eval_source": {
+                "mean": 1031.97713298,
+                "std": 214.43739373541703
+            },
+            "eval_target": {
+                "mean": 818.6832272600001,
+                "std": 114.47666533934381
+            }
+        },
+        {
+            "range_name": "R3_wide",
+            "seed": 2,
+            "train_env": "CustomHopper-source-v0",
+            "udr": {
+                "type": "mass",
+                "bodies": [
+                    "thigh",
+                    "leg",
+                    "foot"
+                ],
+                "scale_low": 0.6,
+                "scale_high": 1.4
+            },
+            "cfg05": {
+                "learning_rate": 0.0003,
+                "gamma": 0.99,
+                "n_steps": 2048,
+                "net_arch": [
+                    64,
+                    64
+                ]
+            },
+            "train_steps": 200000,
+            "eval_episodes": 50,
+            "model_path": "./models/udr_R3_wide_seed2_final_20260105-231431.zip",
+            "interrupted": false,
+            "train_time_sec": 78.31637239456177,
+            "eval_source": {
+                "mean": 715.06577988,
+                "std": 127.22830420806426
+            },
+            "eval_target": {
+                "mean": 720.4430096,
+                "std": 59.25617866932933
+            }
+        }
+    ],
+    "selection_metric": "target_mean_over_seeds (S->T mean across seeds)",
+    "best": {
+        "range_name": "R2_mid",
+        "scale_low": 0.8,
+        "scale_high": 1.2,
+        "train_steps": 200000,
+        "eval_episodes": 50,
+        "seeds": [
+            0,
+            1,
+            2
+        ],
+        "source_mean_over_seeds": 1052.2066653333334,
+        "source_std_over_seeds": 322.4821769417677,
+        "target_mean_over_seeds": 1386.0297551266667,
+        "target_std_over_seeds": 28.538760935260324
+    }
+}

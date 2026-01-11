@@ -1,0 +1,420 @@
+{
+    "per_seed": [
+        {
+            "lr": 0.0001,
+            "gamma": 0.98,
+            "seed": 0,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 385.7508338,
+            "std_return": 12.271542251056706,
+            "wall_time_sec": 81.44177556037903
+        },
+        {
+            "lr": 0.0001,
+            "gamma": 0.98,
+            "seed": 1,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 1088.37848168,
+            "std_return": 217.4420457541801,
+            "wall_time_sec": 109.52538919448853
+        },
+        {
+            "lr": 0.0001,
+            "gamma": 0.98,
+            "seed": 2,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 536.27519336,
+            "std_return": 10.873898826236298,
+            "wall_time_sec": 83.41932368278503
+        },
+        {
+            "lr": 0.0001,
+            "gamma": 0.99,
+            "seed": 0,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 752.5085242,
+            "std_return": 171.6250594346875,
+            "wall_time_sec": 89.73045873641968
+        },
+        {
+            "lr": 0.0001,
+            "gamma": 0.99,
+            "seed": 1,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 384.01984614,
+            "std_return": 51.820858831039935,
+            "wall_time_sec": 91.38020777702332
+        },
+        {
+            "lr": 0.0001,
+            "gamma": 0.99,
+            "seed": 2,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 457.40118838,
+            "std_return": 69.31954351097971,
+            "wall_time_sec": 100.1654543876648
+        },
+        {
+            "lr": 0.0001,
+            "gamma": 0.995,
+            "seed": 0,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 541.3205935,
+            "std_return": 125.48657451585561,
+            "wall_time_sec": 80.78714561462402
+        },
+        {
+            "lr": 0.0001,
+            "gamma": 0.995,
+            "seed": 1,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 571.0662479199999,
+            "std_return": 14.034882870412229,
+            "wall_time_sec": 90.44615316390991
+        },
+        {
+            "lr": 0.0001,
+            "gamma": 0.995,
+            "seed": 2,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 423.61012606,
+            "std_return": 56.0751792175577,
+            "wall_time_sec": 82.78393054008484
+        },
+        {
+            "lr": 0.0003,
+            "gamma": 0.98,
+            "seed": 0,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 504.5088620200001,
+            "std_return": 8.168324857609946,
+            "wall_time_sec": 90.5029468536377
+        },
+        {
+            "lr": 0.0003,
+            "gamma": 0.98,
+            "seed": 1,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 556.0761271,
+            "std_return": 10.486259506538376,
+            "wall_time_sec": 111.82953119277954
+        },
+        {
+            "lr": 0.0003,
+            "gamma": 0.98,
+            "seed": 2,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 661.1291065,
+            "std_return": 61.53449363758902,
+            "wall_time_sec": 97.91977071762085
+        },
+        {
+            "lr": 0.0003,
+            "gamma": 0.99,
+            "seed": 0,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 1511.8092806,
+            "std_return": 28.731797014281902,
+            "wall_time_sec": 106.65339469909668
+        },
+        {
+            "lr": 0.0003,
+            "gamma": 0.99,
+            "seed": 1,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 1291.9174103999999,
+            "std_return": 239.55090918608997,
+            "wall_time_sec": 93.31286001205444
+        },
+        {
+            "lr": 0.0003,
+            "gamma": 0.99,
+            "seed": 2,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 550.8223400400001,
+            "std_return": 14.996917125379353,
+            "wall_time_sec": 79.87321829795837
+        },
+        {
+            "lr": 0.0003,
+            "gamma": 0.995,
+            "seed": 0,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 1032.8452919400002,
+            "std_return": 96.25400851035374,
+            "wall_time_sec": 98.4181387424469
+        },
+        {
+            "lr": 0.0003,
+            "gamma": 0.995,
+            "seed": 1,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 563.73882206,
+            "std_return": 8.605327489667742,
+            "wall_time_sec": 79.35983085632324
+        },
+        {
+            "lr": 0.0003,
+            "gamma": 0.995,
+            "seed": 2,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 1098.84009414,
+            "std_return": 176.6674634692895,
+            "wall_time_sec": 81.66873455047607
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.98,
+            "seed": 0,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 562.63006856,
+            "std_return": 5.747194300261317,
+            "wall_time_sec": 81.5906720161438
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.98,
+            "seed": 1,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 605.60158414,
+            "std_return": 25.272076589779612,
+            "wall_time_sec": 121.01720261573792
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.98,
+            "seed": 2,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 612.0899383600001,
+            "std_return": 22.12819685499142,
+            "wall_time_sec": 104.37959170341492
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.99,
+            "seed": 0,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 673.95151058,
+            "std_return": 21.496508915663732,
+            "wall_time_sec": 80.8352723121643
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.99,
+            "seed": 1,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 1011.3720101800001,
+            "std_return": 234.33580743202774,
+            "wall_time_sec": 87.11783051490784
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.99,
+            "seed": 2,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 698.17460964,
+            "std_return": 32.865308686290824,
+            "wall_time_sec": 103.34435606002808
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.995,
+            "seed": 0,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 1369.1459273000003,
+            "std_return": 12.593611560784987,
+            "wall_time_sec": 100.35309100151062
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.995,
+            "seed": 1,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 1025.37539728,
+            "std_return": 74.52588869695393,
+            "wall_time_sec": 122.21012926101685
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.995,
+            "seed": 2,
+            "train_steps": 200000,
+            "eval_env": "source->target",
+            "eval_episodes": 50,
+            "mean_return": 143.4821267,
+            "std_return": 1.1268942394423234,
+            "wall_time_sec": 106.54149770736694
+        }
+    ],
+    "summary": [
+        {
+            "lr": 0.0003,
+            "gamma": 0.99,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "train_steps": 200000,
+            "metric": "source->target mean_return",
+            "mean_over_seeds": 1118.1830103466666,
+            "std_over_seeds": 411.1055876561283
+        },
+        {
+            "lr": 0.0003,
+            "gamma": 0.995,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "train_steps": 200000,
+            "metric": "source->target mean_return",
+            "mean_over_seeds": 898.4747360466667,
+            "std_over_seeds": 238.22248363483124
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.995,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "train_steps": 200000,
+            "metric": "source->target mean_return",
+            "mean_over_seeds": 846.0011504266668,
+            "std_over_seeds": 516.2003992966038
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.99,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "train_steps": 200000,
+            "metric": "source->target mean_return",
+            "mean_over_seeds": 794.4993768,
+            "std_over_seeds": 153.6706303839472
+        },
+        {
+            "lr": 0.0001,
+            "gamma": 0.98,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "train_steps": 200000,
+            "metric": "source->target mean_return",
+            "mean_over_seeds": 670.1348362800001,
+            "std_over_seeds": 302.0598239790122
+        },
+        {
+            "lr": 0.001,
+            "gamma": 0.98,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "train_steps": 200000,
+            "metric": "source->target mean_return",
+            "mean_over_seeds": 593.4405303533334,
+            "std_over_seeds": 21.946724919827847
+        },
+        {
+            "lr": 0.0003,
+            "gamma": 0.98,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "train_steps": 200000,
+            "metric": "source->target mean_return",
+            "mean_over_seeds": 573.90469854,
+            "std_over_seeds": 65.1708969552981
+        },
+        {
+            "lr": 0.0001,
+            "gamma": 0.99,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "train_steps": 200000,
+            "metric": "source->target mean_return",
+            "mean_over_seeds": 531.3098529066667,
+            "std_over_seeds": 159.25418777055356
+        },
+        {
+            "lr": 0.0001,
+            "gamma": 0.995,
+            "seeds": [
+                0,
+                1,
+                2
+            ],
+            "train_steps": 200000,
+            "metric": "source->target mean_return",
+            "mean_over_seeds": 511.99898915999995,
+            "std_over_seeds": 63.66916746904221
+        }
+    ]
+}

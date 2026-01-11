@@ -1,0 +1,13 @@
+{
+    "lr": 0.0003,
+    "gamma": 0.99,
+    "seeds": [
+        0,
+        1,
+        2
+    ],
+    "train_steps": 200000,
+    "metric": "source->target mean_return",
+    "mean_over_seeds": 1118.1830103466666,
+    "std_over_seeds": 411.1055876561283
+}

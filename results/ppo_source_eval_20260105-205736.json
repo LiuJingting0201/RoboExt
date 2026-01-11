@@ -1,0 +1,7 @@
+{
+    "environment": "CustomHopper-source-v0",
+    "model": "./models/ppo_source_final",
+    "eval_episodes": 50,
+    "mean_return": 1624.71846072,
+    "std_return": 15.636973091528365
+}

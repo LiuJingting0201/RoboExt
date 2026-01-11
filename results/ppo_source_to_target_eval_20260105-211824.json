@@ -1,0 +1,7 @@
+{
+    "training_model": "./models/ppo_source_final.zip",
+    "test_env": "CustomHopper-target-v0",
+    "eval_episodes": 50,
+    "mean_return": 1699.322206,
+    "std_return": 52.75153231442996
+}

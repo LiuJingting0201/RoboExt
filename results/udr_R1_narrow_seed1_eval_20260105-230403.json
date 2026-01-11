@@ -1,0 +1,37 @@
+{
+    "range_name": "R1_narrow",
+    "seed": 1,
+    "train_env": "CustomHopper-source-v0",
+    "udr": {
+        "type": "mass",
+        "bodies": [
+            "thigh",
+            "leg",
+            "foot"
+        ],
+        "scale_low": 0.9,
+        "scale_high": 1.1
+    },
+    "cfg05": {
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "n_steps": 2048,
+        "net_arch": [
+            64,
+            64
+        ]
+    },
+    "train_steps": 200000,
+    "eval_episodes": 50,
+    "model_path": "./models/udr_R1_narrow_seed1_final_20260105-230403.zip",
+    "interrupted": false,
+    "train_time_sec": 88.99343395233154,
+    "eval_source": {
+        "mean": 713.0748869399999,
+        "std": 61.80937938817754
+    },
+    "eval_target": {
+        "mean": 724.42823094,
+        "std": 69.00467948516685
+    }
+}

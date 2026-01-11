@@ -1,0 +1,16 @@
+{
+    "range_name": "R2_mid",
+    "scale_low": 0.8,
+    "scale_high": 1.2,
+    "train_steps": 200000,
+    "eval_episodes": 50,
+    "seeds": [
+        0,
+        1,
+        2
+    ],
+    "source_mean_over_seeds": 1052.2066653333334,
+    "source_std_over_seeds": 322.4821769417677,
+    "target_mean_over_seeds": 1386.0297551266667,
+    "target_std_over_seeds": 28.538760935260324
+}
